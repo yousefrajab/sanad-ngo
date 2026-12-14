@@ -1,59 +1,81 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<div align="center">
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+# سند · Sanad
 
-## About Laravel
+### Foundation for an NGO management web app (work in progress)
+### أساس تطبيق ويب لإدارة عمل مؤسسة أهلية (قيد التطوير)
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+![PHP](https://img.shields.io/badge/PHP-8.2-777BB4?logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?logo=laravel&logoColor=white)
+![Livewire](https://img.shields.io/badge/Livewire-3%20%2B%20Volt-FB70A9)
+![Tailwind](https://img.shields.io/badge/Tailwind-3-06B6D4?logo=tailwindcss&logoColor=white)
+![Status](https://img.shields.io/badge/status-early%20stage-orange)
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+**English** · [العربية](#-سند--بالعربية)
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+</div>
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+## Status
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+This repository is an **early-stage starting point**. It contains the application skeleton only: authentication and an empty dashboard. The NGO-specific features (beneficiaries, projects, reports) have **not been built yet**.
 
-## Laravel Sponsors
+For finished, documented projects from the same author, see:
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+- [Iwaa](https://github.com/yousefrajab/Iwaa): shelter and aid management platform (TypeScript, React, Node.js, Prisma)
+- [Balligh](https://github.com/yousefrajab/Balligh): AI-assisted civic issue reporting (TypeScript, React, Node.js)
+- [ReliefFlow](https://github.com/yousefrajab/relief-flow): humanitarian logistics (Laravel 12)
 
-### Premium Partners
+## What is in the code today
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+- Laravel 12 with **Laravel Breeze** (Livewire + Volt stack)
+- Registration, login, email verification and password reset
+- Profile page: update name and email, change password, delete account
+- A protected `/dashboard` route (placeholder)
+- Tailwind CSS 3 and Vite, SQLite by default
+- Feature tests for the authentication flows
 
-## Contributing
+## Run locally
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Requires PHP 8.2+, Composer and Node.js.
 
-## Code of Conduct
+```bash
+composer install
+cp .env.example .env
+php artisan key:generate
+touch database/database.sqlite
+php artisan migrate
+npm install && npm run dev
+php artisan serve        # http://127.0.0.1:8000
+```
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Run the tests with `php artisan test`.
 
-## Security Vulnerabilities
+## Author
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+**Yousef R. A. Alkhatib** · Computer Systems Engineer · Gaza, Palestine
+[GitHub](https://github.com/yousefrajab) · [LinkedIn](https://www.linkedin.com/in/yousef-al-khateeb) · [Portfolio](https://yousefrajab.github.io/portfolio/) · yousefrajab2018@gmail.com
 
-## License
+---
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+<div dir="rtl" align="right">
+
+## 🇵🇸 سند — بالعربية
+
+### الحالة
+هذا المستودع **نقطة بداية في مرحلة مبكرة**: فيه هيكل التطبيق فقط (تسجيل الدخول ولوحة تحكم فارغة). ميزات المؤسسة نفسها (المستفيدون، المشاريع، التقارير) **لم تُبنَ بعد**.
+
+للاطلاع على مشاريع مكتملة وموثّقة لنفس المطوّر: [إيواء](https://github.com/yousefrajab/Iwaa) و[بلّغ](https://github.com/yousefrajab/Balligh) و[ReliefFlow](https://github.com/yousefrajab/relief-flow).
+
+### الموجود في الكود حالياً
+- Laravel 12 مع **Laravel Breeze** (حزمة Livewire وVolt).
+- التسجيل وتسجيل الدخول وتأكيد البريد واستعادة كلمة المرور.
+- صفحة الملف الشخصي: تعديل الاسم والبريد وتغيير كلمة المرور وحذف الحساب.
+- مسار `/dashboard` محمي (مؤقت).
+- Tailwind CSS وVite، وقاعدة SQLite افتراضياً.
+
+### التشغيل
+الأوامر في قسم **Run locally** أعلاه.
+
+</div>
